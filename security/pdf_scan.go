@@ -29,7 +29,7 @@ const (
 
 // pdfActiveNames adalah nama (name object) PDF yang menandakan konten aktif.
 // Referensi: Didier Stevens, pdfid; ISO 32000-1 (JavaScript, Actions,
-// Embedded files, XFA, RichMedia).
+// Embedded files, XFA, RichMedia, remote go-to, multimedia).
 var pdfActiveNames = map[string]struct{}{
 	"JS":            {},
 	"JavaScript":    {},
@@ -42,6 +42,11 @@ var pdfActiveNames = map[string]struct{}{
 	"RichMedia":     {},
 	"SubmitForm":    {},
 	"ImportData":    {},
+	"GoToR":         {},
+	"GoToE":         {},
+	"Rendition":     {},
+	"Movie":         {},
+	"Sound":         {},
 }
 
 // FindPDFActiveContent memeriksa struktur PDF dan mengembalikan daftar unik
